@@ -2,7 +2,7 @@
 # Fiyatlar ÖRNEKTİR, kendi fiyat listenle değiştir.
 
 M2_FIYATLARI = {  # perde türü -> 1 m² fiyatı (TL)
-    "stor": 450,
+    "stor": 250,
     "zebra": 600,
 }
 MIN_M2 = 1.0  # 1 m²'den küçük perde 1 m² sayılır (örnek kural)
